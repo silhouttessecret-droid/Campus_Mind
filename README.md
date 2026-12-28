@@ -127,4 +127,4 @@ Projet réalisé dans le cadre du module **Représentation De Connaissances 2** 
 
 * **CHAIB Ayoub**
 * **CHERIF Abdeldjalil Ryan**
-* **Encadrante :** Mme Alouane
+* **Encadrante :** Mme Aliane
