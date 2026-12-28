@@ -1,0 +1,5 @@
+streamlit>=1.38
+chromadb>=0.5
+ollama>=0.4
+rank-bm25
+pandas
